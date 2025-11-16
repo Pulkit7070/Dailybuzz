@@ -1,0 +1,11 @@
+id,title,company,location,job_type,deadline,link,description
+job_001,Software Engineer - Python Developer,Tech Solutions Inc.,"Bangalore, Karnataka",Full-time,2025-12-31,https://example.com/job/001,Looking for an experienced Python developer with 2+ years of experience in web development.
+job_002,Data Science Intern,AI Innovations,"Mumbai, Maharashtra",Internship,2025-11-30,https://example.com/job/002,Internship opportunity for students interested in machine learning and data analysis.
+job_003,Government Clerk Position,State Government,Delhi,Government,2025-12-15,https://example.com/job/003,Government job opening for clerk position. Minimum qualification: Graduation.
+job_004,Frontend Developer,WebTech Solutions,"Hyderabad, Telangana",Full-time,2025-12-20,https://example.com/job/004,React.js developer needed for frontend development projects.
+job_005,Research Assistant - Education,University Research Center,"Pune, Maharashtra",Part-time,2025-11-25,https://example.com/job/005,Part-time research assistant position for education research projects.
+job_006,Marketing Intern,Digital Marketing Agency,"Chennai, Tamil Nadu",Internship,2025-12-10,https://example.com/job/006,Internship for marketing students interested in digital marketing.
+job_007,Bank PO Recruitment,Public Sector Bank,All India,Government,2025-12-05,https://example.com/job/007,Probationary Officer recruitment drive. Age limit: 21-30 years.
+job_008,Backend Developer - Node.js,StartupXYZ,Remote,Full-time,2025-12-28,https://example.com/job/008,Remote position for Node.js backend developer. Work from anywhere.
+job_009,Content Writing Intern,Media House,"Kolkata, West Bengal",Internship,2025-11-20,https://example.com/job/009,Content writing internship for students with good writing skills.
+job_010,SSC CGL Recruitment,Staff Selection Commission,All India,Government,2025-12-12,https://example.com/job/010,Combined Graduate Level examination notification. Multiple vacancies.
